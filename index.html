@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VANDEX OS — All-in-One Student Super App for Nigeria &amp; Africa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #09090b;
+      color: #f4f4f5;
+      scroll-behavior: smooth;
+    }
+    .glass {
+      background: rgba(24, 24, 27, 0.72);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glow {
+      background: radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.22), transparent 60%);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+
+  <div class="glow fixed inset-0 pointer-events-none z-0"></div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 glass border-b border-zinc-800/70">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" onclick="showHome(event)" class="flex items-center gap-2.5 font-bold tracking-tight text-lg text-white">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-cyan-400 flex items-center justify-center text-sm font-extrabold text-zinc-950">V</span>
+        <span>VANDEX <span class="text-indigo-400">OS</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
+        <a href="#features" onclick="showHome(event, 'features')" class="hover:text-white transition">16 Features</a>
+        <a href="#highlights" onclick="showHome(event, 'highlights')" class="hover:text-white transition">Core Systems</a>
+        <a href="#pricing" onclick="showHome(event, 'pricing')" class="hover:text-white transition">Pricing</a>
+        <a href="#investors" onclick="showHome(event, 'investors')" class="hover:text-white transition">Investors</a>
+      </nav>
+      <span class="inline-flex items-center gap-2 text-xs font-medium px-3 py-1.5 rounded-full bg-amber-500/10 text-amber-300 border border-amber-500/20">
+        <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+        In Active Development
+      </span>
+    </div>
+  </header>
+
+  <main class="relative z-10 max-w-6xl mx-auto px-6">
+
+    <!-- HOME VIEW -->
+    <div id="home-view">
+      <!-- Hero -->
+      <section class="pt-20 pb-14 md:pt-28 md:pb-20 text-center">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass text-xs font-medium text-indigo-300 mb-6">
+          Universities, Polytechnics &amp; Colleges across Nigeria &amp; Africa
+        </div>
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white max-w-4xl mx-auto leading-tight">
+          One tap, <span class="bg-gradient-to-r from-indigo-400 via-sky-400 to-cyan-300 bg-clip-text text-transparent">endless possibilities.</span>
+        </h1>
+        <p class="mt-6 text-base md:text-lg text-zinc-400 max-w-2xl mx-auto leading-relaxed">
+          <strong class="text-zinc-200">VANDEX OS</strong> is the All-in-One Student Super App unifying study, money, style, business, trading, and campus life—powered by <strong class="text-indigo-300">Oracle AI</strong>, anti-proxy attendance, and pan-African curriculum notes.
+        </p>
+        <div class="mt-9 flex flex-wrap items-center justify-center gap-4">
+          <a href="#features" class="px-6 py-3 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white font-semibold text-sm transition shadow-lg shadow-indigo-500/25">
+            Explore All 16 Features
+          </a>
+          <a href="#investors" class="px-6 py-3 rounded-xl glass hover:bg-zinc-800/80 text-zinc-200 font-medium text-sm transition">
+            Investor Outreach
+          </a>
+        </div>
+      </section>
+
+      <!-- Core Highlights -->
+      <section id="highlights" class="grid md:grid-cols-3 gap-4 pb-20">
+        <div onclick="openFeature(13)" class="glass rounded-2xl p-6 border border-indigo-500/20 hover:border-indigo-400/50 transition cursor-pointer">
+          <div class="text-xs font-semibold uppercase tracking-wider text-indigo-400">Anti-Proxy Tech</div>
+          <h3 class="text-lg font-bold text-white mt-2">Smart Attendance &amp; CA</h3>
+          <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
+            Rotating 30s QR codes, 100m GPS geofencing, one-device-one-student lock, immutable logs, and automatic 30-mark CA grading.
+          </p>
+        </div>
+        <div onclick="openFeature(14)" class="glass rounded-2xl p-6 border border-cyan-500/20 hover:border-cyan-400/50 transition cursor-pointer">
+          <div class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Pan-African Scope</div>
+          <h3 class="text-lg font-bold text-white mt-2">Full Curriculum &amp; Notes</h3>
+          <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
+            Nigeria (Federal, State, Private, Poly, Colleges) + Ghana, Togo, Benin, Kenya, Cameroon &amp; South Africa—structured down to 3–4 page lecture notes.
+          </p>
+        </div>
+        <div onclick="openFeature(5)" class="glass rounded-2xl p-6 border border-emerald-500/20 hover:border-emerald-400/50 transition cursor-pointer">
+          <div class="text-xs font-semibold uppercase tracking-wider text-emerald-400">In-House AI</div>
+          <h3 class="text-lg font-bold text-white mt-2">Oracle AI &amp; Style Hub</h3>
+          <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
+            Study, Chat &amp; Exam modes with step-by-step assignment solving, image generation, and an authentic Masculine/Feminine anime mannequin studio.
+          </p>
+        </div>
+      </section>
+
+      <!-- All 16 Features -->
+      <section id="features" class="pb-20">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-widest text-cyan-400">Complete Ecosystem</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-white mt-2">All 16 VANDEX Features</h2>
+            <p class="text-xs text-zinc-400 mt-1">Click any feature card to open its dedicated page.</p>
+          </div>
+          <div class="flex flex-wrap gap-2" id="filterBar">
+            <button data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-indigo-500 text-white transition">All (16)</button>
+            <button data-filter="academics" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium glass text-zinc-300 hover:text-white transition">Academics</button>
+            <button data-filter="ai" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium glass text-zinc-300 hover:text-white transition">AI &amp; Style</button>
+            <button data-filter="finance" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium glass text-zinc-300 hover:text-white transition">Finance &amp; Trade</button>
+            <button data-filter="campus" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium glass text-zinc-300 hover:text-white transition">Campus &amp; Social</button>
+          </div>
+        </div>
+        <div id="moduleGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </section>
+
+      <!-- Pricing -->
+      <section id="pricing" class="pb-20">
+        <div class="text-center mb-10">
+          <span class="text-xs font-semibold uppercase tracking-widest text-indigo-400">Subscriptions</span>
+          <h2 class="text-2xl md:text-3xl font-bold text-white mt-2">Vandex Premium Plans</h2>
+          <p class="text-sm text-zinc-400 mt-2">3-day free trial for new users • Paystack, Flutterwave, Bank Transfer &amp; USDT</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-5">
+          <div class="glass rounded-2xl p-7">
+            <div class="text-sm font-semibold text-zinc-300">Monthly</div>
+            <div class="text-3xl font-extrabold text-white mt-3">₦3,000<span class="text-sm font-normal text-zinc-400">/mo</span></div>
+            <p class="text-xs text-zinc-400 mt-2">Full access to all 16 modules, Oracle AI, live charts &amp; offline PDF notes.</p>
+          </div>
+          <div class="glass rounded-2xl p-7 border border-indigo-500/50 relative">
+            <span class="absolute -top-3 right-5 px-3 py-0.5 rounded-full bg-indigo-500 text-[11px] font-semibold text-white">Popular</span>
+            <div class="text-sm font-semibold text-indigo-300">6 Months</div>
+            <div class="text-3xl font-extrabold text-white mt-3">₦17,000<span class="text-sm font-normal text-zinc-400">/6 mo</span></div>
+            <p class="text-xs text-zinc-400 mt-2">Ideal for a full university semester with uninterrupted exam prep &amp; analytics.</p>
+          </div>
+          <div class="glass rounded-2xl p-7">
+            <div class="text-sm font-semibold text-zinc-300">Yearly</div>
+            <div class="text-3xl font-extrabold text-white mt-3">₦35,000<span class="text-sm font-normal text-zinc-400">/yr</span></div>
+            <p class="text-xs text-zinc-400 mt-2">Best value for two full semesters, summer learning &amp; continuous upgrades.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Investors & Contact -->
+      <section id="investors" class="pb-24">
+        <div class="glass rounded-3xl p-8 md:p-10 text-center border border-zinc-800">
+          <span class="text-xs font-semibold uppercase tracking-widest text-cyan-400">Investor Outreach</span>
+          <h2 class="text-2xl md:text-3xl font-bold text-white mt-2">To Be the No.1 Student Super App in Africa</h2>
+          <p class="text-zinc-400 text-sm mt-3 max-w-xl mx-auto">
+            Founded by <strong class="text-zinc-200">Harrison Uduak Covenant</strong> — Frontend Developer, AI Evaluator &amp; 200-Level Computer Science Student, Glorious Vision University (Lagos, Nigeria • WAT, UTC+1).
+          </p>
+          <div class="mt-6 flex flex-wrap justify-center gap-3 text-sm">
+            <a href="mailto:covenantharrison26@gmail.com" class="px-5 py-2.5 rounded-xl bg-white text-zinc-950 font-semibold hover:bg-zinc-200 transition">
+              Request Pitch Deck / Live Demo
+            </a>
+            <a href="https://linkedin.com/in/covenant-harrison-851a90453" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl glass text-zinc-200 font-medium hover:bg-zinc-800 transition">
+              Connect on LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- INDIVIDUAL FEATURE PAGE VIEW -->
+    <div id="detail-view" class="hidden pt-10 pb-24">
+      <button onclick="showHome(event, 'features')" class="inline-flex items-center gap-2 text-xs font-medium text-zinc-400 hover:text-white glass px-4 py-2 rounded-xl mb-6 transition">
+        &larr; Back to All 16 Features
+      </button>
+
+      <div id="detail-content" class="glass rounded-3xl p-7 md:p-10 border border-indigo-500/20"></div>
+    </div>
+
+  </main>
+
+  <footer class="border-t border-zinc-800/70 py-8 text-center text-xs text-zinc-500">
+    &copy; <span id="year"></span> VANDEX OS — Public Architectural Showcase. Source code &amp; live platform in private development.
+  </footer>
+
+  <script>
+    const modules = [
+      {
+        id: 1, title: "CGPA Calculator / Navigator", category: "academics",
+        desc: "University/Department setup, 5.0 GPA calculator, degree class prediction, smart next-semester targets, charts & PDF export.",
+        highlights: [
+          "Select University > Department > Level > Semester and enter Course Code, Credit Unit, and Grade (A=5 to F=0).",
+          "Calculates Semester GPA, Cumulative CGPA, Total Units, and Class of Degree prediction (First Class, 2:1, 2:2, Third Class).",
+          "Smart Navigator shows exact grades needed next semester to hit your target class, plus history charts and PDF export."
+        ]
+      },
+      {
+        id: 2, title: "IQ & Neuro Tracker", category: "academics",
+        desc: "Daily Logic/Maths/Pattern/Memory/Verbal quizzes, focus/sleep/mood logs, weekly insights & brain training games.",
+        highlights: [
+          "Daily IQ quizzes across Logic, Maths, Pattern, Memory, and Verbal reasoning with Week/Month/Semester graphs.",
+          "Neuro Tracker logs daily focus (1–10), hours slept, mood, and study hours to generate weekly performance insights.",
+          "Built-in brain training games including Memory Match, Number Sequence, and Reaction Time."
+        ]
+      },
+      {
+        id: 3, title: "Assimilator, Simulation & Analyzer", category: "academics",
+        desc: "3-way learning (Simple, Story, Quiz), timed exam simulation & Red/Yellow/Green course assimilation scoring.",
+        highlights: [
+          "Assimilator teaches any topic (e.g., CSC 201 – Boolean Algebra) in 3 ways: Simple Explanation, Story/Analogy, and Quiz.",
+          "Exam Simulation runs timed pressure tests (e.g., 30 minutes for 20 questions).",
+          "Assimilation Analyzer scores retention per course: Red (0–39%), Yellow (40–69%), and Green (70–100%)."
+        ]
+      },
+      {
+        id: 4, title: "Style Mentor AI Anime", category: "ai",
+        desc: "Masculine/Feminine anime mannequin styling with skin tone, body type, full-body front view, Surprise Me & Creators Arena sharing.",
+        highlights: [
+          "Describe any outfit in plain language and preview it on an accurate full-body anime mannequin.",
+          "Customize mannequin gender presentation (Masculine or Feminine), skin tone, body type, and hairstyle.",
+          "Swap Top, Bottom, Shoes, Accessories, Cap, or Bag, or tap Surprise Me for Church, Party, Lecture, Date, Interview, or Owambe."
+        ]
+      },
+      {
+        id: 5, title: "Oracle AI Chatbot", category: "ai",
+        desc: "Fast in-house AI in Study, Chat & Exam modes with full memory, detailed lecturer-level answers & image generation.",
+        highlights: [
+          "Three dedicated modes: Study Mode (detailed, lecturer-style), Chat Mode (friendly), and Exam Mode (short, direct).",
+          "Solves assignments, writes essays, summarizes notes, plans study timetables, and generates anime/custom images.",
+          "Maintains conversation history per user with fast, non-redundant responses."
+        ]
+      },
+      {
+        id: 6, title: "Assignment Solver", category: "academics",
+        desc: "Photo/PDF/text upload, step-by-step Maths/Physics/Accounting workings, 'Explain like 100L' & originality checks.",
+        highlights: [
+          "Upload a photo, PDF, or type any question for step-by-step solutions with full explanations.",
+          "Shows clear workings for Maths, Physics, and Accounting problems.",
+          "Includes an 'Explain like I'm in 100 Level' button and plagiarism/originality checking."
+        ]
+      },
+      {
+        id: 7, title: "Exam Prep Dashboard", category: "academics",
+        desc: "Countdown, syllabus coverage %, past questions, mock tests, weak topics & auto-generated daily study timetables.",
+        highlights: [
+          "Select upcoming exam course and date to track days left, syllabus coverage %, and weak topics.",
+          "Centralizes past questions and timed mock tests in one dashboard.",
+          "Auto-generates daily study tasks and a full timetable from today until exam day."
+        ]
+      },
+      {
+        id: 8, title: "Campus Marketplace", category: "campus",
+        desc: "Student shops with school filter, in-app buyer-seller chat, Verified Seller badges & ₦500 product boosts.",
+        highlights: [
+          "Student entrepreneurs create shops with photos, prices, location, and WhatsApp contact across Food, Clothes, Phones, Laptops, Hair, Data, and Hostel items.",
+          "Filter listings by specific university (e.g., GVU only) and chat directly inside VANDEX.",
+          "Admin-verified seller badges and ₦500 product boosts for extra visibility."
+        ]
+      },
+      {
+        id: 9, title: "Creators Arena", category: "campus",
+        desc: "Instagram + LinkedIn for students: ideas, quotes, internships, jobs, experiences & trending campus feeds.",
+        highlights: [
+          "Post text, images, videos, or motivational quotes with likes, comments, shares, and follows.",
+          "Dedicated feeds for Ideas, Motivational Quotes, Experiences, Job Opportunities, Internships, and Connections.",
+          "Surfaces trending campus posts directly on the home dashboard."
+        ]
+      },
+      {
+        id: 10, title: "Global Connect", category: "campus",
+        desc: "Find study buddies by course, school, or country with chat, group chat & study video calls across Africa.",
+        highlights: [
+          "Connect with students studying the same course across Nigeria, Ghana, Togo, Benin, Kenya, Cameroon, and South Africa.",
+          "Filter study partners by school, course, or shared academic interests.",
+          "Built-in 1-on-1 chat, group chat, and video calls for study sessions."
+        ]
+      },
+      {
+        id: 11, title: "USDT, Trading & Finance Academy", category: "finance",
+        desc: "Crypto/Forex/USDT lessons, live BTC/ETH/EURUSD/XAUUSD charts, $10k paper trading simulation & risk warnings.",
+        highlights: [
+          "Structured lessons from beginner to pro: Bitcoin, USDT, candlesticks, Support & Resistance, and Risk Management.",
+          "Live real-time charts for BTC, USDT, ETH, EUR/USD, GBP/USD, and XAU/USD (Binance/TradingView integration).",
+          "Practice trading with virtual $10,000 before switching to Live View, backed by clear risk warnings."
+        ]
+      },
+      {
+        id: 12, title: "Gift Card & Gaming Hub", category: "finance",
+        desc: "Free Fire/PUBG/CODM/FIFA/PES squads & leaderboards plus Amazon/iTunes/Steam gift card rate calculator.",
+        highlights: [
+          "Dedicated game rooms for Free Fire, PUBG, Call of Duty Mobile, FIFA, and PES.",
+          "Create squads, find teammates, chat, and climb the student gamer leaderboard.",
+          "Buy/sell Amazon, iTunes, and Steam gift cards with a rate calculator and verified vendors."
+        ]
+      },
+      {
+        id: 13, title: "Anti-Proxy Attendance & CA", category: "academics",
+        desc: "30s rotating QR, 100m GPS geofencing, one-device lock, immutable logs, 30-mark CA grading & Excel/PDF export.",
+        highlights: [
+          "Lecturer starts a session with a 10-minute code and QR that refreshes every 30 seconds.",
+          "Enforces 100m GPS geofencing, one device per student per session, and immutable check-in logs.",
+          "Auto-calculates 30-mark CA (Attendance 5 + Test 1 10 + Test 2 10 + Assignment 5) + Exam 70 = 100 total, with CSV/PDF export."
+        ],
+        externalLink: "attendance.html"
+      },
+      {
+        id: 14, title: "Curriculum & Detailed Notes", category: "academics",
+        desc: "All Nigerian & African schools, NUC/NBTE base, 3–4 page notes per topic, formulas, exam Q&As & offline PDFs.",
+        highlights: [
+          "Covers Federal, State, and Private Universities, Polytechnics, and Colleges across Nigeria and Africa.",
+          "Hierarchy: School > Faculty > Department > Programme > Level > Semester > Course List > Detailed Notes.",
+          "Includes definitions, Nigerian/African examples, merits/demerits, formulas, 5 likely exam Q&As, bookmarking, and offline PDF downloads."
+        ]
+      },
+      {
+        id: 15, title: "Investors Outreach", category: "campus",
+        desc: "Live traction metrics, roadmap, pitch deck requests & founder meeting booking form.",
+        highlights: [
+          "Displays key growth metrics: Total Users, Total Schools, Daily Active Users, and Revenue.",
+          "Allows investors to request the pitch deck, review the product roadmap, and book a meeting.",
+          "Built-in inquiry form capturing Name, Company, Investment Interest, and Message."
+        ]
+      },
+      {
+        id: 16, title: "Unified Home Dashboard", category: "ai",
+        desc: "Single-screen hub for today's attendance, CGPA, next exam, Oracle AI shortcut, deals & trending posts.",
+        highlights: [
+          "Centralized snapshot of Today's Attendance, current CGPA, and Next Exam countdown.",
+          "One-tap shortcut to Oracle AI, Campus Marketplace deals, and trending Creators Arena posts.",
+          "Mobile-first Bottom Navigation: Home, Study, Oracle AI, Marketplace, and Profile."
+        ]
+      }
+    ];
+
+    const grid = document.getElementById("moduleGrid");
+    const buttons = document.querySelectorAll(".filter-btn");
+    const homeView = document.getElementById("home-view");
+    const detailView = document.getElementById("detail-view");
+    const detailContent = document.getElementById("detail-content");
+
+    function renderModules(filter = "all") {
+      const items = filter === "all" ? modules : modules.filter(m => m.category === filter);
+      grid.innerHTML = items.map(m => `
+        <div onclick="openFeature(${m.id})" class="glass rounded-2xl p-5 hover:border-indigo-500/50 transition group cursor-pointer flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-indigo-400">${m.category}</span>
+              <span class="text-[11px] text-zinc-500">#${String(m.id).padStart(2, "0")}</span>
+            </div>
+            <h3 class="font-semibold text-white group-hover:text-indigo-200 transition">${m.title}</h3>
+            <p class="text-xs text-zinc-400 mt-2 leading-relaxed">${m.desc}</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-zinc-800/70 text-[11px] font-medium text-indigo-400 group-hover:text-indigo-300 flex items-center justify-between">
+            <span>Open module page</span>
+            <span>&rarr;</span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function openFeature(id) {
+      const m = modules.find(item => item.id === id);
+      if (!m) return;
+
+      const idx = modules.findIndex(item => item.id === id);
+      const prev = modules[(idx - 1 + modules.length) % modules.length];
+      const next = modules[(idx + 1) % modules.length];
+
+      detailContent.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <span class="text-xs font-semibold uppercase tracking-widest text-indigo-400">${m.category} • Module #${String(m.id).padStart(2, "0")}</span>
+          <span class="text-[11px] px-3 py-1 rounded-full bg-amber-500/10 text-amber-300 border border-amber-500/20">Preview Specification</span>
+        </div>
+        <h1 class="text-2xl md:text-4xl font-extrabold text-white">${m.title}</h1>
+        <p class="text-sm md:text-base text-zinc-300 mt-4 leading-relaxed max-w-3xl">${m.desc}</p>
+
+        <div class="mt-8">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-zinc-400 mb-4">Key Capabilities</h2>
+          <ul class="space-y-3">
+            ${m.highlights.map(h => `
+              <li class="flex items-start gap-3 bg-zinc-900/80 border border-zinc-800 rounded-xl p-4 text-sm text-zinc-200">
+                <span class="text-indigo-400 font-bold mt-0.5">&#10003;</span>
+                <span>${h}</span>
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          ${m.externalLink ? `
+            <a href="${m.externalLink}" class="px-5 py-2.5 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white text-sm font-semibold transition">
+              Launch Interactive Attendance Prototype &rarr;
+            </a>
+          ` : `
+            <a href="mailto:covenantharrison26@gmail.com?subject=VANDEX%20OS%20-%20${encodeURIComponent(m.title)}" class="px-5 py-2.5 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white text-sm font-semibold transition">
+              Request Private Demo for This Module
+            </a>
+          `}
+          <button onclick="showHome(event, 'pricing')" class="px-5 py-2.5 rounded-xl glass hover:bg-zinc-800 text-zinc-200 text-sm font-medium transition">
+            View Premium Plans
+          </button>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-zinc-800/80 flex items-center justify-between gap-4 text-xs">
+          <button onclick="openFeature(${prev.id})" class="text-zinc-400 hover:text-white transition text-left">
+            &larr; Prev: <strong class="text-zinc-200">${prev.title}</strong>
+          </button>
+          <button onclick="openFeature(${next.id})" class="text-zinc-400 hover:text-white transition text-right">
+            Next: <strong class="text-zinc-200">${next.title}</strong> &rarr;
+          </button>
+        </div>
+      `;
+
+      homeView.classList.add("hidden");
+      detailView.classList.remove("hidden");
+      window.location.hash = `feature-${id}`;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function showHome(e, sectionId = null) {
+      if (e) e.preventDefault();
+      detailView.classList.add("hidden");
+      homeView.classList.remove("hidden");
+      if (sectionId) {
+        history.pushState("", document.title, `#${sectionId}`);
+        document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth" });
+      } else {
+        history.pushState("", document.title, window.location.pathname + window.location.search);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
+
+    window.addEventListener("hashchange", () => {
+      const match = window.location.hash.match(/^#feature-(\d+)$/);
+      if (match) {
+        openFeature(Number(match[1]));
+      } else {
+        detailView.classList.add("hidden");
+        homeView.classList.remove("hidden");
+      }
+    });
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        buttons.forEach(b => {
+          b.classList.remove("bg-indigo-500", "text-white");
+          b.classList.add("glass", "text-zinc-300");
+        });
+        btn.classList.remove("glass", "text-zinc-300");
+        btn.classList.add("bg-indigo-500", "text-white");
+        renderModules(btn.dataset.filter);
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderModules();
+
+    // Open directly to a feature page if loaded with #feature-X
+    const initMatch = window.location.hash.match(/^#feature-(\d+)$/);
+    if (initMatch) openFeature(Number(initMatch[1]));
+  </script>
+</body>
+</html>
